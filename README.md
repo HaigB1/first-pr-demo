@@ -2,17 +2,17 @@
 
 A simple demo project.
 
-## Instalation
+## Installation
 
-Run the folowing command to get started:
+Run the following command to get started:
 
 ```bash
-npm instal
+npm install
 ```
 
 ## Usage
 
-Import the module and call the main funtion:
+Import the module and call the main function:
 
 ```js
 const demo = require('./demo');
